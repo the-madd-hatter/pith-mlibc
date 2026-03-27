@@ -1,5 +1,6 @@
 #ifndef MLIBC_INTERNAL_SYSDEPS
 #define MLIBC_INTERNAL_SYSDEPS
+#include <bits/ansi/timespec.h>
 
 #include <stddef.h>
 
